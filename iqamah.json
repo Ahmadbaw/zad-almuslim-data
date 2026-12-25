@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "updated": "2026-12-25",
+  "countries": {
+    "JO": {
+      "name": "وزارة الأوقاف الأردنية",
+      "source": "https://alrai.com/article/10543574",
+      "minutes": { "FAJR": 20, "DHUHR": 15, "ASR": 15, "MAGHRIB": 5, "ISHA": 10 },
+      "seasons": [ { "from": "04-01", "to": "10-31", "minutes": { "FAJR": 30 } } ],
+      "ramadan": { "FAJR": 20 }
+    },
+    "SA": {
+      "name": "وزارة الشؤون الإسلامية السعودية",
+      "source": "https://x.com/Saudi_Moia/status/1406558753340772361",
+      "minutes": { "FAJR": 25, "DHUHR": 20, "ASR": 20, "MAGHRIB": 10, "ISHA": 20 }
+    },
+    "AE": {
+      "name": "الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة",
+      "source": "https://www.awqaf.gov.ae/prayer-times",
+      "minutes": { "FAJR": 25, "DHUHR": 20, "ASR": 20, "MAGHRIB": 8, "ISHA": 20 }
+    },
+    "QA": {
+      "name": "وزارة الأوقاف القطرية",
+      "source": "https://al-sharq.com/article/12/07/2021",
+      "minutes": { "FAJR": 20, "DHUHR": 20, "ASR": 20, "MAGHRIB": 10, "ISHA": 20 }
+    }
+  }
+}
